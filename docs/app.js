@@ -12,12 +12,16 @@
   };
 
   var BOARD_COLUMNS = [
-    { key: "backlog", label: "Backlog" },
-    { key: "todo", label: "Todo" },
-    { key: "doing", label: "Doing" },
-    { key: "review", label: "Review" },
-    { key: "done", label: "Done" }
+    { key: "before", label: "논의 전", description: "Parking Lot" },
+    { key: "during", label: "논의 중", description: "현재 대화" },
+    { key: "complete", label: "기획 완료", description: "근거 기록됨" }
   ];
+
+  var PRIORITY_LABEL = {
+    p1: "P1 지금",
+    p2: "P2 다음",
+    p3: "P3 보류"
+  };
 
   var MILESTONE_STATUS_LABEL = {
     planned: "예정",
@@ -132,15 +136,21 @@
       var body = cards.length
         ? cards
             .map(function (t) {
+              var priorityClass = t.priority ? " priority-" + t.priority : "";
+              var priorityLabel = t.priority
+                ? '<span class="task-priority task-priority-' + esc(t.priority) + '">' +
+                  esc(PRIORITY_LABEL[t.priority] || t.priority) + "</span>"
+                : "";
               var docLink = t.relatedDocument
                 ? '<a class="task-doc" target="_blank" rel="noopener" href="' +
                   esc(repositoryUrl + "/blob/main/" + t.relatedDocument) + '">' +
                   esc(t.relatedDocument) + "</a>"
                 : "";
               return (
-                '<div class="task-card">' +
+                '<div class="task-card' + priorityClass + '">' +
                 '<p class="task-title">' + esc(t.title) + "</p>" +
                 '<p class="task-meta">' +
+                priorityLabel +
                 '<span class="task-category">' + esc(t.category) + "</span>" +
                 docLink +
                 "</p></div>"
@@ -151,7 +161,8 @@
 
       return (
         '<div class="board-col board-col-' + col.key + '">' +
-        '<div class="board-col-head"><h3>' + col.label + "</h3>" +
+        '<div class="board-col-head"><div><h3>' + col.label + "</h3>" +
+        '<p class="board-col-description">' + esc(col.description) + "</p></div>" +
         '<span class="board-count">' + cards.length + "</span></div>" +
         '<div class="board-cards">' + body + "</div></div>"
       );

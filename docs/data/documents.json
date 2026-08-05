@@ -1,5 +1,19 @@
 [
   {
+    "title": "Daily Planning Workflow",
+    "path": "00_Project/DailyPlanningWorkflow.md",
+    "status": "Decision · 확정",
+    "updatedAt": "2026-08-05",
+    "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/00_Project/DailyPlanningWorkflow.md"
+  },
+  {
+    "title": "DayLog-003",
+    "path": "04_Logs/DayLog-003.md",
+    "status": "Session Log",
+    "updatedAt": "2026-08-05",
+    "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/04_Logs/DayLog-003.md"
+  },
+  {
     "title": "DayLog-002",
     "path": "04_Logs/DayLog-002.md",
     "status": "Session Log",
@@ -52,7 +66,7 @@
     "title": "README",
     "path": "README.md",
     "status": "개요",
-    "updatedAt": "2026-07-07",
+    "updatedAt": "2026-08-05",
     "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/README.md"
   }
 ]
