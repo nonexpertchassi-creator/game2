@@ -1,5 +1,26 @@
 [
   {
+    "title": "World Foundation",
+    "path": "03_World/WorldFoundation.md",
+    "status": "Decision v0.1",
+    "updatedAt": "2026-08-05",
+    "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/03_World/WorldFoundation.md"
+  },
+  {
+    "title": "Taoism and Talismans",
+    "path": "02_Gameplay/TaoismAndTalismans.md",
+    "status": "Decision + Hypothesis v0.1",
+    "updatedAt": "2026-08-05",
+    "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/02_Gameplay/TaoismAndTalismans.md"
+  },
+  {
+    "title": "DayLog-004",
+    "path": "04_Logs/DayLog-004.md",
+    "status": "Session Log",
+    "updatedAt": "2026-08-05",
+    "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/04_Logs/DayLog-004.md"
+  },
+  {
     "title": "Daily Planning Workflow",
     "path": "00_Project/DailyPlanningWorkflow.md",
     "status": "Decision · 확정",
@@ -23,15 +44,15 @@
   {
     "title": "Game Philosophy",
     "path": "GamePhilosophy.md",
-    "status": "Hypothesis v0.1",
-    "updatedAt": "2026-07-08",
+    "status": "Hypothesis v0.2",
+    "updatedAt": "2026-08-05",
     "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/GamePhilosophy.md"
   },
   {
     "title": "Player Actions",
     "path": "02_Gameplay/PlayerActions.md",
-    "status": "Hypothesis v0.1",
-    "updatedAt": "2026-07-08",
+    "status": "Hypothesis v0.2",
+    "updatedAt": "2026-08-05",
     "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/02_Gameplay/PlayerActions.md"
   },
   {
