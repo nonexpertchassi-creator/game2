@@ -137,17 +137,17 @@
   {
     "id": "T-016",
     "title": "최근 대화의 확정 기획을 Git과 동기화",
-    "status": "during",
-    "priority": "p1",
+    "status": "complete",
+    "priority": null,
     "category": "운영",
-    "relatedDocument": "04_Logs/DayLog-003.md",
+    "relatedDocument": "04_Logs/DayLog-004.md",
     "updatedAt": "2026-08-05"
   },
   {
     "id": "T-017",
     "title": "기본 공격의 손맛 정의",
-    "status": "before",
-    "priority": "p2",
+    "status": "during",
+    "priority": "p1",
     "category": "기획",
     "relatedDocument": "02_Gameplay/PlayerActions.md",
     "updatedAt": "2026-08-05"

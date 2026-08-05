@@ -2,8 +2,8 @@
   "projectName": "game2",
   "phase": "Pre-production",
   "currentMilestone": "M1 — 귀신의 숲 기획 v0.1",
-  "currentFocus": "최근 대화와 Git 기획 문서 동기화",
-  "nextAction": "최근 대화에서 확정된 세계관·캐릭터·정화·부적 내용을 Git 문서와 대조하고 누락 내용을 반영한다.",
+  "currentFocus": "기본 공격의 손맛 정의",
+  "nextAction": "좌클릭 1회가 기본 공격 1회에 대응하는지부터 정의한다.",
   "updatedAt": "2026-08-05",
   "repositoryUrl": "https://github.com/nonexpertchassi-creator/game2"
 }

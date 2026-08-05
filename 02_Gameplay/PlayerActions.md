@@ -1,10 +1,16 @@
 ---
-Status: Hypothesis v0.1
-Last Updated: 2026-07-08
-Session: 002
+Status: Hypothesis v0.2
+Last Updated: 2026-08-05
+Session: 004
 ---
 
 # Player Actions
+
+## Current P1
+
+기본 공격의 손맛을 한 번에 하나의 질문으로 정의한다.
+
+첫 번째 결정은 좌클릭 1회와 공격 1회의 관계다.
 
 ## TODO
 

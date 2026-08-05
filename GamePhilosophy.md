@@ -1,11 +1,11 @@
 ---
-Status: Hypothesis v0.1
+Status: Hypothesis v0.2
 Created: 2026-07-08
-Last Updated: 2026-07-08
-Session: 002
+Last Updated: 2026-08-05
+Session: 004
 ---
 
-# Game Philosophy v0.1
+# Game Philosophy v0.2
 
 ## 목적
 
@@ -20,6 +20,8 @@ Session: 002
 
 - 플레이어에게 정답을 강요하지 않는다.
 - 플레이어에게 선택권을 제공한다.
+- 평타, 부적, 혼합처럼 서로 다른 방식으로 같은 문제를 해결할 수 있어야 한다.
+- 특정 시스템을 사용하지 않으면 진행할 수 없는 강제를 피한다.
 - 캐릭터의 성장과 플레이어의 성장이 함께 이루어져야 한다.
 - 시스템은 플레이 시간을 늘리기 위해 존재하지 않는다.
 - 시스템은 플레이 경험을 더 좋게 만들기 위해 존재한다.
@@ -31,7 +33,7 @@ Session: 002
 
 ## Status
 
-Hypothesis v0.1
+Hypothesis v0.2
 
 ---
 
