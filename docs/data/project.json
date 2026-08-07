@@ -3,7 +3,7 @@
   "phase": "Pre-production",
   "currentMilestone": "M1 — 귀신의 숲 기획 v0.1",
   "currentFocus": "기본 공격의 손맛 정의",
-  "nextAction": "3타에 HP 피해는 받되 경직되지 않는 슈퍼아머를 적용할지 결정한다.",
+  "nextAction": "차지 중 이동을 허용할지 결정한다.",
   "updatedAt": "2026-08-07",
   "repositoryUrl": "https://github.com/nonexpertchassi-creator/game2"
 }
