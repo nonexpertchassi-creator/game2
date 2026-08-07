@@ -1,7 +1,7 @@
 ---
-Status: Hypothesis v0.2
-Last Updated: 2026-08-05
-Session: 004
+Status: Decision + Hypothesis v0.3
+Last Updated: 2026-08-07
+Session: 005
 ---
 
 # Player Actions
@@ -10,7 +10,9 @@ Session: 004
 
 기본 공격의 손맛을 한 번에 하나의 질문으로 정의한다.
 
-첫 번째 결정은 좌클릭 1회와 공격 1회의 관계다.
+현재까지 확정된 입력, 3타 콤보, 피격 반응과 예약 회피는 `01_Decisions/Decision-002.md`를 기준으로 한다.
+
+다음 결정은 3타 슈퍼아머 적용 여부다.
 
 ## TODO
 
