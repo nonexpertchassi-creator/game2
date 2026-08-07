@@ -149,7 +149,16 @@
     "status": "during",
     "priority": "p1",
     "category": "기획",
-    "relatedDocument": "02_Gameplay/PlayerActions.md",
-    "updatedAt": "2026-08-05"
+    "relatedDocument": "01_Decisions/Decision-002.md",
+    "updatedAt": "2026-08-07"
+  },
+  {
+    "id": "T-018",
+    "title": "오행 변신과 변신 중 상호작용 연출",
+    "status": "before",
+    "priority": "p3",
+    "category": "기획",
+    "relatedDocument": null,
+    "updatedAt": "2026-08-07"
   }
 ]

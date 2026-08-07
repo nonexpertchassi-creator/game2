@@ -1,5 +1,19 @@
 [
   {
+    "title": "Decision-002 — 기본 공격 입력과 3타 콤보",
+    "path": "01_Decisions/Decision-002.md",
+    "status": "Decision + Hypothesis v0.1",
+    "updatedAt": "2026-08-07",
+    "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/01_Decisions/Decision-002.md"
+  },
+  {
+    "title": "DayLog-005",
+    "path": "04_Logs/DayLog-005.md",
+    "status": "Session Log · 진행 중",
+    "updatedAt": "2026-08-07",
+    "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/04_Logs/DayLog-005.md"
+  },
+  {
     "title": "World Foundation",
     "path": "03_World/WorldFoundation.md",
     "status": "Decision v0.1",
@@ -51,8 +65,8 @@
   {
     "title": "Player Actions",
     "path": "02_Gameplay/PlayerActions.md",
-    "status": "Hypothesis v0.2",
-    "updatedAt": "2026-08-05",
+    "status": "Decision + Hypothesis v0.3",
+    "updatedAt": "2026-08-07",
     "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/02_Gameplay/PlayerActions.md"
   },
   {
