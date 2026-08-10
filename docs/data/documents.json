@@ -1,5 +1,19 @@
 [
   {
+    "title": "Decision-003 — 봉인화와 첫 출발 명분",
+    "path": "01_Decisions/Decision-003.md",
+    "status": "Decision + Hypothesis v0.1",
+    "updatedAt": "2026-08-10",
+    "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/01_Decisions/Decision-003.md"
+  },
+  {
+    "title": "DayLog-007",
+    "path": "04_Logs/DayLog-007.md",
+    "status": "Session Log",
+    "updatedAt": "2026-08-10",
+    "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/04_Logs/DayLog-007.md"
+  },
+  {
     "title": "DayLog-006",
     "path": "04_Logs/DayLog-006.md",
     "status": "Session Log",
