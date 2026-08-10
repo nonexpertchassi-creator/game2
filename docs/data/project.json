@@ -3,7 +3,7 @@
   "phase": "Pre-production",
   "currentMilestone": "M1 — 귀신의 숲 기획 v0.1",
   "currentFocus": "기본 공격의 손맛 정의",
-  "nextAction": "차지 중 이동을 허용할지 결정한다.",
-  "updatedAt": "2026-08-07",
+  "nextAction": "기본 공격의 남은 수치와 모션을 프로토타입 단계로 넘기고 기획 v0.1을 완료 처리할지 결정한다.",
+  "updatedAt": "2026-08-10",
   "repositoryUrl": "https://github.com/nonexpertchassi-creator/game2"
 }
