@@ -1,5 +1,19 @@
 [
   {
+    "title": "Ghost Forest Event Flow",
+    "path": "03_World/GhostForestEventFlow.md",
+    "status": "Decision + Hypothesis v0.1",
+    "updatedAt": "2026-08-10",
+    "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/03_World/GhostForestEventFlow.md"
+  },
+  {
+    "title": "DayLog-008",
+    "path": "04_Logs/DayLog-008.md",
+    "status": "Session Log · 진행 중",
+    "updatedAt": "2026-08-10",
+    "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/04_Logs/DayLog-008.md"
+  },
+  {
     "title": "Decision-003 — 봉인화와 첫 출발 명분",
     "path": "01_Decisions/Decision-003.md",
     "status": "Decision + Hypothesis v0.1",
@@ -23,7 +37,7 @@
   {
     "title": "Decision-002 — 기본 공격 입력과 3타 콤보",
     "path": "01_Decisions/Decision-002.md",
-    "status": "Decision + Prototype Hypothesis v0.4",
+    "status": "Decision + Prototype Hypothesis v0.5",
     "updatedAt": "2026-08-10",
     "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/01_Decisions/Decision-002.md"
   },
@@ -107,8 +121,8 @@
   {
     "title": "Controls",
     "path": "02_Gameplay/Controls.md",
-    "status": "방향 확정 · 세부 후보",
-    "updatedAt": "2026-07-07",
+    "status": "행동 역할 확정 · 키 세부 후보",
+    "updatedAt": "2026-08-10",
     "githubUrl": "https://github.com/nonexpertchassi-creator/game2/blob/main/02_Gameplay/Controls.md"
   },
   {
