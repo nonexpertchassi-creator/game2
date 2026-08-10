@@ -1,7 +1,7 @@
 ---
-Status: Decision + Hypothesis v0.3
-Last Updated: 2026-08-07
-Session: 005
+Status: Decision + Hypothesis v0.4
+Last Updated: 2026-08-10
+Session: 006
 ---
 
 # Player Actions
@@ -12,7 +12,7 @@ Session: 005
 
 현재까지 확정된 입력, 3타 콤보, 피격 반응과 예약 회피는 `01_Decisions/Decision-002.md`를 기준으로 한다.
 
-다음 결정은 차지 중 이동 가능 여부다.
+다음 결정은 기본 공격 기획 v0.1의 완료 처리 여부다.
 
 ## TODO
 
