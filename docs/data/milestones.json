@@ -3,7 +3,7 @@
     "id": "M1",
     "title": "M1 — 귀신의 숲 기획 v0.1",
     "status": "active",
-    "progress": 30,
+    "progress": 40,
     "completionCriteria": [
       {
         "title": "게임 철학 정리",
@@ -52,8 +52,8 @@
       },
       {
         "title": "주인공의 첫 번째 명분 정리",
-        "done": false,
-        "evidence": null
+        "done": true,
+        "evidence": "01_Decisions/Decision-003.md"
       }
     ]
   }

@@ -2,8 +2,8 @@
   "projectName": "game2",
   "phase": "Pre-production",
   "currentMilestone": "M1 — 귀신의 숲 기획 v0.1",
-  "currentFocus": "주인공의 첫 번째 명분 정의",
-  "nextAction": "주인공이 귀신의 숲 사건에 처음 개입하는 계기를 한 문장으로 정의한다.",
+  "currentFocus": "귀신의 숲 사건 흐름 문서화",
+  "nextAction": "주인공이 마을에 내려온 직후 처음 마주치는 사건을 하나 정한다.",
   "updatedAt": "2026-08-10",
   "repositoryUrl": "https://github.com/nonexpertchassi-creator/game2"
 }

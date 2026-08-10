@@ -11,10 +11,10 @@
   {
     "id": "T-002",
     "title": "주인공의 첫 번째 명분 정의",
-    "status": "during",
-    "priority": "p1",
+    "status": "complete",
+    "priority": null,
     "category": "기획",
-    "relatedDocument": null,
+    "relatedDocument": "01_Decisions/Decision-003.md",
     "updatedAt": "2026-08-10"
   },
   {
@@ -38,11 +38,11 @@
   {
     "id": "T-005",
     "title": "귀신의 숲 사건 흐름 문서화",
-    "status": "before",
-    "priority": "p2",
+    "status": "during",
+    "priority": "p1",
     "category": "기획",
     "relatedDocument": null,
-    "updatedAt": "2026-08-05"
+    "updatedAt": "2026-08-10"
   },
   {
     "id": "T-006",
